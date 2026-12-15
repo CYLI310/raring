@@ -1,0 +1,27 @@
+/* Raring's own ground, ink and sport colors (Shared/Theme.swift). Nothing is loaded from other sites. */
+:root { color-scheme: dark; --ground: #07080B; --ink: #fff; --ink2: rgba(255,255,255,.72); --line: rgba(255,255,255,.14); --bike: #FFC52E; }
+* { box-sizing: border-box; }
+html { background: var(--ground); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink2); font: 400 1.0625rem/1.55 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow-x: hidden; }
+a { color: var(--ink); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--bike); outline-offset: 3px; }
+strong { color: var(--ink); font-weight: 600; }
+header { position: relative; display: grid; grid-template-columns: minmax(7rem, 27vw) 1fr; gap: clamp(1.25rem, 4vw, 4rem); height: clamp(17rem, 44vw, 30rem); padding-left: clamp(1.25rem, 4vw, 4rem); overflow: hidden; border-bottom: 1px solid var(--line); }
+header svg { display: block; width: 100%; height: auto; align-self: start; margin-top: 1.5rem; }
+header div { align-self: end; padding: 0 1.25rem clamp(1.5rem, 4vw, 3rem) 0; max-width: 34rem; }
+h1 { margin: 0 0 .6rem; color: var(--ink); font-size: clamp(1.75rem, 4.4vw, 3rem); line-height: 1.05; font-weight: 700; letter-spacing: -.02em; text-wrap: balance; }
+header p { margin: 0; }
+main { padding: 0 clamp(1.25rem, 4vw, 4rem) 5rem; }
+section { display: grid; grid-template-columns: minmax(0, 23rem) minmax(0, 38rem); gap: .75rem clamp(1.25rem, 4vw, 4rem); padding: 2.25rem 0; border-bottom: 1px solid var(--line); }
+section > h2 { margin: 0; color: var(--ink); }
+/* What the screen says, at the size the app says it. */
+.seen { font-size: clamp(3rem, 6vw, 4.75rem); line-height: .92; font-weight: 900; font-stretch: 50%; font-family: -apple-system, system-ui, "Arial Narrow", "Roboto Condensed", sans-serif; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.seen.small { font-size: clamp(1.9rem, 3.4vw, 2.6rem); line-height: 1; }
+section > .ride { color: var(--bike); }
+.plain { font-size: 1.25rem; line-height: 1.3; font-weight: 650; }
+section p { margin: 0 0 .8rem; }
+section p:last-child { margin-bottom: 0; }
+footer { padding: 0 clamp(1.25rem, 4vw, 4rem) 4rem; }
+footer p { max-width: 38rem; margin: 0 0 .5rem; }
+@media (max-width: 46rem) { section { grid-template-columns: 1fr; } }
+@media (min-width: 46.01rem) { header { grid-template-columns: minmax(0, 23rem) minmax(0, 38rem); } }
